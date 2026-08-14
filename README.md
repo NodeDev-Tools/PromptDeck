@@ -1,4 +1,3 @@
-========================================================
   PromptDeck  v1.0
   by NodeDev Tools
   A control panel & prompt studio for Stable Diffusion
