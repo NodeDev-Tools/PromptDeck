@@ -1,4 +1,4 @@
-  PromptDeck  v1.0
+  PromptDeck
   by NodeDev Tools
   A control panel & prompt studio for Stable Diffusion
   (Automatic1111 / Forge / Forge Neo)
